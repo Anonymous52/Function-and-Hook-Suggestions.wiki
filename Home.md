@@ -1,2 +1,3 @@
-Welcome to the Function-and-Hook-Suggestions wiki!
-1st: Item.setBow()
+* Custom Functions 
+       1. Item.setBow()
+       2. Item.setfurnaceFuel()
